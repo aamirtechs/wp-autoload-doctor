@@ -1,0 +1,5 @@
+option_name,value_size_bytes,autoload,last_updated,plugin_owner,value_preview,transient_expiry
+siteurl,45,yes,2026-11-20,WordPress core,https://example.com,
+woocommerce_stale_small,1024,yes,2024-06-01,WooCommerce,"{""note"":""old""}",
+my_custom_option,0,yes,2026-11-28,Custom,,
+_transient_no_expiry_recorded,1024,yes,2026-11-28,WordPress core,cached,

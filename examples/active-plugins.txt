@@ -1,0 +1,8 @@
+# Active plugins on the sample site, one slug per line.
+# Lines starting with # are ignored, and blank lines are ignored.
+woocommerce
+# Yoast SEO stores its options under the wpseo prefix, not yoast-seo.
+wpseo
+elementor
+contact-form-7
+wordfence

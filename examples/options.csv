@@ -1,0 +1,31 @@
+option_name,value_size_bytes,autoload,last_updated,plugin_owner,value_preview,transient_expiry
+siteurl,45,yes,2026-11-20,WordPress core,https://example.com,
+blogname,28,yes,2026-11-20,WordPress core,My Shop,
+woocommerce_settings,245760,yes,2026-11-01,WooCommerce,"{""currency"":""USD"",""tax"":true}",
+wpseo_options,180224,yes,2026-10-15,Yoast SEO,"{""title_separator"":""-"",""breadcrumbs"":true}",
+elementor_global_css,102400,yes,2026-11-10,Elementor,.elementor-kit-5{--e-global-color-primary:#333},
+_transient_wc_cart_9f2a,2048,yes,2026-11-25,WooCommerce,a:3:{i:0;s:4:"cart"},2026-11-20
+_transient_timeout_old_plugin,512,yes,2025-01-10,WordPress core,1765324800,2025-02-01
+old_plugin_settings,65536,yes,2023-05-01,,"{""legacy"":true}",
+deleted_plugin_data,131072,yes,2024-02-14,,s:120:"old rows never cleaned up",
+my_custom_option,0,yes,2026-11-28,Custom,,
+WOOCommerce_Settings,1024,yes,2026-11-29,WooCommerce,"{""currency"":""USD""}",
+contact_form_7_settings,8192,yes,2026-11-05,Contact Form 7,"{""recaptcha"":""v2""}",
+wordfence_options,98304,yes,2026-11-18,Wordfence,"{""alertEmails"":""admin@example.com""}",
+transients_cleanup_log,512,no,2026-11-01,WordPress core,done,
+big_noautoload_blob,1048576,no,2026-11-02,Some Plugin,"s:1048576:""large blob, not autoloaded""",
+woocommerce_stale_small,1024,yes,2024-06-01,WooCommerce,"{""note"":""old""}",
+_site_transient_update_plugins,4096,yes,2026-11-30,WordPress core,"O:8:""stdClass"":3:{...}",2027-01-01
+_transient_no_expiry_recorded,1024,yes,2026-11-28,WordPress core,cached,
+bad_size_option,not-a-number,yes,2026-11-20,WooCommerce,"{""broken"":true}",
+bad_date_option,2048,yes,not-a-date,WooCommerce,"{""broken"":true}",
+short_row,1024,yes
+,1024,yes,2026-11-20,WooCommerce,"{""no_name"":true}",
+weird_autoload_flag,1024,maybe,2026-11-20,WooCommerce,"{""flag"":""maybe""}",
+jetpack_options,200704,yes,2026-10-20,Jetpack,"{""modules"":[""stats""]}",
+updraftplus_settings,40960,yes,2026-11-15,UpdraftPlus,"{""schedule"":""weekly""}",
+woocommerce_api_keys,2048,yes,2026-11-22,WooCommerce,"{""keys"":2}",
+wc_admin_notes,1024,yes,2026-11-25,WooCommerce,"{""notes"":5}",
+woocommerce_boundary_size,153600,yes,2026-11-20,WooCommerce,"{""limit"":""exactly 150 KB""}",
+woocommerce_boundary_stale,512,yes,2025-12-04,WooCommerce,"{""limit"":""exactly 365 days""}",
+woocommerce_empty_noautoload,0,no,2026-11-20,WooCommerce,,

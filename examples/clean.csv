@@ -1,0 +1,7 @@
+option_name,value_size_bytes,autoload,last_updated,plugin_owner,value_preview,transient_expiry
+siteurl,45,yes,2026-11-20,WordPress core,https://example.com,
+blogname,28,yes,2026-11-20,WordPress core,My Shop,
+woocommerce_settings,4096,yes,2026-11-15,WooCommerce,"{""currency"":""USD""}",
+wpseo_options,8192,yes,2026-11-10,Yoast SEO,"{""title_separator"":""-""}",
+elementor_global_css,2048,yes,2026-11-18,Elementor,.elementor-kit-5{color:#333},
+_site_transient_update_plugins,4096,yes,2026-11-30,WordPress core,"O:8:""stdClass"":3:{...}",2027-01-01

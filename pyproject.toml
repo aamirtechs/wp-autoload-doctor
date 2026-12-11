@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wp-autoload-doctor"
+version = "1.0.0"
+description = "Audit a WordPress wp_options CSV export for autoload bloat: total size over the 800 KB Site Health threshold, oversized options, orphaned options, expired transients, stale and empty autoloaded options, and duplicate names"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+wp-autoload-doctor = "wp_autoload_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["wp_autoload_doctor"]
