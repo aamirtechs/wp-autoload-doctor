@@ -59,9 +59,9 @@ handled. Only `option_name` is required; the other columns
 are optional, and the checks that need a missing column
 are skipped.
 
-The `autoload` column accepts yes, y, true, 1, and on as
-autoloaded, and no, n, false, 0, off, and none as not
-autoloaded. An empty autoload field is treated as not
+The `autoload` column accepts yes, y, true, 1, on, auto, and
+auto-on as autoloaded, and no, n, false, 0, off, auto-off,
+and none as not autoloaded. An empty autoload field is treated as not
 autoloaded, matching how WordPress treats a missing
 autoload column.
 

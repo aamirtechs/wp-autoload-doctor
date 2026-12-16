@@ -127,6 +127,16 @@ class TestParseSize(unittest.TestCase):
 class TestParseAutoload(unittest.TestCase):
     """Autoload flag parsing accepts the common spellings."""
 
+    def test_wordpress_auto_flags_contribute_to_total(self):
+        text = HEADER
+        for flag in ("auto", "auto-on", "auto-off"):
+            text += make_row(name=flag, autoload=flag)
+        options, findings, total = audit_text(text)
+        self.assertEqual(findings_by_rule(findings, "invalid-autoload"), [])
+        self.assertEqual([row["autoload"] for row in options],
+                         [True, True, False])
+        self.assertEqual(total, 8192)
+
     def test_yes_values(self):
         for text in ("yes", "Yes", "YES", "y", "true", "True",
                      "1", "on", "ON"):

@@ -152,8 +152,8 @@ DATE_FORMATS = (
     "%m/%d/%Y",
 )
 
-FALSE_VALUES = ("no", "n", "false", "0", "off", "none", "")
-TRUE_VALUES = ("yes", "y", "true", "1", "on")
+FALSE_VALUES = ("no", "n", "false", "0", "off", "auto-off", "none", "")
+TRUE_VALUES = ("yes", "y", "true", "1", "on", "auto", "auto-on")
 
 
 class Finding:
@@ -235,8 +235,8 @@ def parse_size(text):
 def parse_autoload(text):
     """Parse an autoload flag, returning (value, is_valid).
 
-    Accepts yes, y, true, 1, and on as True, and no, n, false,
-    0, off, and none as False. An empty field means the flag
+    Accepts yes, y, true, 1, on, auto, and auto-on as True, and
+    no, n, false, 0, off, auto-off, and none as False. An empty field means the flag
     was not recorded, which is treated as False and valid,
     matching how WordPress treats a missing autoload column.
     Any other value is invalid.
