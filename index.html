@@ -770,8 +770,8 @@ var KNOWN_CORE_PREFIXES = new Set([
   "sidebars_widgets", "recently_edited",
   "customize_changeset", "wpmu"
 ]);
-var FALSE_VALUES = ["no", "n", "false", "0", "off", "none", ""];
-var TRUE_VALUES = ["yes", "y", "true", "1", "on"];
+var FALSE_VALUES = ["no", "n", "false", "0", "off", "auto-off", "none", ""];
+var TRUE_VALUES = ["yes", "y", "true", "1", "on", "auto", "auto-on"];
 function InputError(message) { this.message = message; }
 function Finding(option, rule, severity, message) {
   return { option: option, rule: rule, severity: severity, message: message };
