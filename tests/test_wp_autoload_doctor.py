@@ -462,6 +462,20 @@ class TestDuplicates(unittest.TestCase):
 class TestTransients(unittest.TestCase):
     """Expired transient detection uses the expiry column."""
 
+    def test_epoch_seconds_and_invalid_expiry(self):
+        text = (HEADER
+                + make_row(name="_transient_old", expiry="1765324800")
+                + make_row(name="_transient_next", expiry="1798761600")
+                + make_row(name="_transient_bad", expiry="bad"))
+        options, findings, total = audit_text(text)
+        for option, seconds in zip(options, (1765324800, 1798761600)):
+            self.assertEqual(option["transient_expiry"],
+                             datetime.fromtimestamp(seconds, timezone.utc))
+        self.assertEqual(len(findings_by_rule(
+            findings, "expired-transient")), 1)
+        self.assertEqual(len(findings_by_rule(
+            findings, "invalid-date")), 1)
+
     def test_expired_transient_is_error(self):
         text = HEADER + make_row(
             name="_transient_wc_cart", expiry="2026-11-20")

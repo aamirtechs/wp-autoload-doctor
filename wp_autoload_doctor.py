@@ -97,7 +97,7 @@ import argparse
 import csv
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 __version__ = "1.0.0"
 
@@ -453,6 +453,14 @@ def parse_csv(handle, as_of):
             if not raw:
                 continue
             parsed = parse_date(raw)
+            # Preserve valid compact ISO dates before trying epoch seconds.
+            if (parsed is None and key == "transient_expiry"
+                    and raw.isascii() and raw.removeprefix("-").isdigit()):
+                try:
+                    parsed = (datetime(1970, 1, 1, tzinfo=timezone.utc)
+                              + timedelta(seconds=int(raw)))
+                except (ValueError, OverflowError):
+                    pass  # Report out-of-range timestamps as invalid dates.
             if parsed is None:
                 findings.append(Finding(
                     name, "invalid-date", "error",
