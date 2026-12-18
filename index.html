@@ -932,6 +932,14 @@ function parseCsv(text) {
       var raw = cells.get(column);
       if (!raw) return;
       var parsed = parseDate(raw);
+      if (parsed === null && key === "transient_expiry" && /^-?[0-9]+$/.test(raw)) {
+        var date = new Date(Number(raw) * 1000);
+        var year = date.getUTCFullYear();
+        if (year >= 1 && year <= 9999) {
+          parsed = { micro: date.getTime() * 1000, y: year,
+            mo: date.getUTCMonth() + 1, d: date.getUTCDate() };
+        }
+      }
       if (parsed === null) {
         findings.push(Finding(name, "invalid-date", "error",
           label + " " + pyRepr(raw) + " is not a readable date"));

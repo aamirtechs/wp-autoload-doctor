@@ -68,8 +68,8 @@ autoload column.
 The `transient_expiry` column holds the date a transient
 expires, as an ISO 8601 date or datetime, or a common
 day/month/year form. A transient is any option whose name
-starts with `_transient_` or `_site_transient_`. A Unix
-epoch timeout is not yet accepted, see good first issue 3.
+starts with `_transient_` or `_site_transient_`. Unix
+epoch seconds are also accepted and interpreted in UTC.
 Non-transient options ignore the expiry column entirely.
 
 The `--active-plugins` file is a text file with one active
